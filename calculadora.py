@@ -38,10 +38,11 @@ visor_exp.grid(row=0, column=0, columnspan=4, sticky="nsew")
 visor_main = tkinter.Label(frame, text="0", font=FONTE_VISOR_PRINCIPAL, background=cor_preto, foreground=cor_branca, anchor="e") 
 visor_main.grid(row=1, column=0, columnspan=4, sticky="nsew")
 
+# Calcula quantas linhas e colunas de botões existem
 contador_linhas = len(botoes_valores) 
 contador_colunas = len(botoes_valores[0]) 
 
-#Configurando colunas e linhas
+# Faz as linhas e colunas crescerem proporcionalmente a janela
 for i in range(contador_colunas):
     frame.grid_columnconfigure(i, weight=1) 
 for i in range(contador_linhas + 2): 
